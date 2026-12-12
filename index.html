@@ -666,11 +666,12 @@
   .shock-tag b {
     display: inline-grid;
     place-items: center;
-    width: 24px;
-    height: 24px;
+    width: 30px;
+    height: 20px;
+    padding: 0 2px;
     background: var(--red);
     color: var(--white);
-    font-size: 12px;
+    font-size: 9px;
     font-weight: 900;
     font-style: italic;
     letter-spacing: 0;
@@ -919,7 +920,7 @@
     text-align: center;
   }
 
-  .matrix thead th.call-head { text-align: left; padding-left: 18px; }
+  .matrix thead th.call-head { text-align: left; padding-left: 8px; }
 
   .matrix thead th .p-head {
     display: block;
@@ -951,7 +952,7 @@
   .matrix tbody tr:hover { background: rgba(255, 255, 255, 0.035); }
 
   .matrix tbody th {
-    padding: 10px 14px 10px 18px;
+    padding: 8px 10px 8px 8px;
     border-bottom: 1px solid var(--line-soft);
     text-align: left;
     width: 44%;
@@ -963,20 +964,22 @@
   .call-line {
     display: flex;
     align-items: flex-start;
-    gap: 11px;
+    gap: 8px;
   }
 
   .call-code {
     flex: 0 0 auto;
     display: inline-grid;
     place-items: center;
-    width: 24px;
-    height: 24px;
+    width: 28px;
+    height: 18px;
+    padding: 0 2px;
     border: 1px solid rgba(225, 6, 0, 0.40);
     color: var(--red-hot);
-    font-size: 11px;
+    font-size: 9px;
     font-weight: 900;
     font-style: italic;
+    letter-spacing: 0;
     line-height: 1;
     clip-path: polygon(12% 0, 100% 0, 88% 100%, 0 100%);
   }
@@ -1031,7 +1034,7 @@
     border-top: 1px solid var(--line);
     background: rgba(225, 6, 0, 0.06);
     text-align: left;
-    padding-left: 18px;
+    padding-left: 8px;
     font-size: 9px;
     font-style: normal;
     font-weight: 700;
@@ -1403,7 +1406,7 @@
       <div class="shocks-grid">
         <article class="shock shock-main">
           <div>
-            <span class="shock-tag"><b aria-hidden="true">M</b> Drivers' champion</span>
+            <span class="shock-tag"><b aria-hidden="true">Q1</b> Drivers' champion</span>
             <div class="fraction"><span class="n">0</span><span class="slash">/</span><span class="d">7</span></div>
             <p class="shock-answer">Correct answer <strong>Kimi Antonelli</strong></p>
             <p class="shock-copy">Nobody in the group picked the champion. Kimi Antonelli took the title.</p>
@@ -1424,14 +1427,14 @@
         </article>
 
         <article class="shock">
-          <span class="shock-tag"><b aria-hidden="true">Y</b> Retirement by Dec 7</span>
+          <span class="shock-tag"><b aria-hidden="true">Q2</b> Retirement by Dec 7</span>
           <div class="fraction"><span class="n">1</span><span class="slash">/</span><span class="d">7</span></div>
           <p class="shock-answer">Correct answer <strong>No</strong></p>
           <p class="shock-copy">Six of seven said the world champion would retire. Only Ellie called it.</p>
         </article>
 
         <article class="shock">
-          <span class="shock-tag"><b aria-hidden="true">C</b> Leader at summer break</span>
+          <span class="shock-tag"><b aria-hidden="true">Q3</b> Leader at summer break</span>
           <div class="fraction"><span class="n">2</span><span class="slash">/</span><span class="d">7</span></div>
           <p class="shock-answer">Correct answer <strong>Mercedes</strong></p>
           <p class="shock-copy">Most backed McLaren or Red Bull. Björn and Caspar were the only Mercedes picks.</p>
@@ -1441,10 +1444,10 @@
       <div class="also">
         <div class="also-head"><span>Also heavily against consensus</span><span>2 of 7 each</span></div>
         <div class="also-grid">
-          <div class="also-item"><span class="also-code">F</span><span class="also-call">Norris &amp; Piastri within 25 pts</span><span class="also-score">Correct: No</span></div>
-          <div class="also-item"><span class="also-code">H</span><span class="also-call">A race with 0 DNFs / DNSs</span><span class="also-score">Correct: No</span></div>
-          <div class="also-item"><span class="also-code">Q</span><span class="also-call">Leclerc ahead of Hamilton</span><span class="also-score">Correct: No</span></div>
-          <div class="also-item"><span class="also-code">W</span><span class="also-call">All teams score a point</span><span class="also-score">Correct: No</span></div>
+          <div class="also-item"><span class="also-code">Q4</span><span class="also-call">Norris &amp; Piastri within 25 pts</span><span class="also-score">Correct: No</span></div>
+          <div class="also-item"><span class="also-code">Q5</span><span class="also-call">A race with 0 DNFs / DNSs</span><span class="also-score">Correct: No</span></div>
+          <div class="also-item"><span class="also-code">Q6</span><span class="also-call">Leclerc ahead of Hamilton</span><span class="also-score">Correct: No</span></div>
+          <div class="also-item"><span class="also-code">Q7</span><span class="also-call">All teams score a point</span><span class="also-score">Correct: No</span></div>
         </div>
       </div>
     </section>
@@ -1480,7 +1483,7 @@
           </thead>
           <tbody>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">M</span><span class="call-text"><span class="call-name">Drivers' champion</span><span class="call-answer">Correct: <b>Kimi Antonelli</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q1</span><span class="call-text"><span class="call-name">Drivers' champion</span><span class="call-answer">Correct: <b>Kimi Antonelli</b></span></span></div></th>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
@@ -1490,7 +1493,7 @@
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Y</span><span class="call-text"><span class="call-name">World champion retirement by Dec 7</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q2</span><span class="call-text"><span class="call-name">World champion retirement by Dec 7</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
@@ -1500,7 +1503,7 @@
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">C</span><span class="call-text"><span class="call-name">Championship-leading constructor at summer break</span><span class="call-answer">Correct: <b>Mercedes</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q3</span><span class="call-text"><span class="call-name">Championship-leading constructor at summer break</span><span class="call-answer">Correct: <b>Mercedes</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
@@ -1510,7 +1513,7 @@
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">F</span><span class="call-text"><span class="call-name">Norris &amp; Piastri within 25 pts</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q4</span><span class="call-text"><span class="call-name">Norris &amp; Piastri within 25 pts</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
@@ -1520,7 +1523,7 @@
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">H</span><span class="call-text"><span class="call-name">A race with 0 DNFs / DNSs</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q5</span><span class="call-text"><span class="call-name">A race with 0 DNFs / DNSs</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
@@ -1530,7 +1533,7 @@
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q</span><span class="call-text"><span class="call-name">Leclerc ahead of Hamilton</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q6</span><span class="call-text"><span class="call-name">Leclerc ahead of Hamilton</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
@@ -1540,7 +1543,7 @@
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">W</span><span class="call-text"><span class="call-name">All teams score a point</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q7</span><span class="call-text"><span class="call-name">All teams score a point</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
@@ -1550,7 +1553,7 @@
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">G</span><span class="call-text"><span class="call-name">Aston Martin last</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q8</span><span class="call-text"><span class="call-name">Aston Martin last</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
@@ -1560,7 +1563,7 @@
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">J</span><span class="call-text"><span class="call-name">RB drivers unchanged at break</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q9</span><span class="call-text"><span class="call-name">RB drivers unchanged at break</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
@@ -1570,7 +1573,7 @@
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">N</span><span class="call-text"><span class="call-name">Ferrari win a title</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q10</span><span class="call-text"><span class="call-name">Ferrari win a title</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
@@ -1580,7 +1583,7 @@
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">P</span><span class="call-text"><span class="call-name">Constructors' champ led at break</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q11</span><span class="call-text"><span class="call-name">Constructors' champ led at break</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
@@ -1590,7 +1593,7 @@
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">V</span><span class="call-text"><span class="call-name">Williams 6th or better</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q12</span><span class="call-text"><span class="call-name">Williams 6th or better</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
@@ -1600,7 +1603,7 @@
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">O</span><span class="call-text"><span class="call-name">New Driver World Champion</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q13</span><span class="call-text"><span class="call-name">New Driver World Champion</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
@@ -1610,7 +1613,7 @@
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">X</span><span class="call-text"><span class="call-name">More than 60 DNFs</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q14</span><span class="call-text"><span class="call-name">More than 60 DNFs</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
@@ -1620,7 +1623,7 @@
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">D</span><span class="call-text"><span class="call-name">Top-4 teams are Merc / RB / Ferrari / McLaren</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q15</span><span class="call-text"><span class="call-name">Top-4 teams are Merc / RB / Ferrari / McLaren</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
@@ -1630,7 +1633,7 @@
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">K</span><span class="call-text"><span class="call-name">A double DNF before break</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q16</span><span class="call-text"><span class="call-name">A double DNF before break</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
@@ -1640,7 +1643,7 @@
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">L</span><span class="call-text"><span class="call-name">Grid collision with damage</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q17</span><span class="call-text"><span class="call-name">Grid collision with damage</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
@@ -1650,7 +1653,7 @@
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">R</span><span class="call-text"><span class="call-name">Sainz ahead of Albon</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q18</span><span class="call-text"><span class="call-name">Sainz ahead of Albon</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
@@ -1660,7 +1663,7 @@
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">S</span><span class="call-text"><span class="call-name">Bottas ahead of Perez</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q19</span><span class="call-text"><span class="call-name">Bottas ahead of Perez</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
@@ -1670,7 +1673,7 @@
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">T</span><span class="call-text"><span class="call-name">Ocon has 2027 seat</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q20</span><span class="call-text"><span class="call-name">Ocon has 2027 seat</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
@@ -1680,7 +1683,7 @@
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">U</span><span class="call-text"><span class="call-name">4+ teams won a race</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q21</span><span class="call-text"><span class="call-name">4+ teams won a race</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
@@ -1690,7 +1693,7 @@
                 <td class="miss"><span class="mark" title="Missed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Missed</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">E</span><span class="call-text"><span class="call-name">P1 &amp; P2 from same team</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q22</span><span class="call-text"><span class="call-name">P1 &amp; P2 from same team</span><span class="call-answer">Correct: <b>No</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
@@ -1700,7 +1703,7 @@
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
               </tr>
               <tr>
-                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">I</span><span class="call-text"><span class="call-name">7+ different podium finishers</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
+                <th scope="row"><div class="call-line"><span class="call-code" aria-hidden="true">Q23</span><span class="call-text"><span class="call-name">7+ different podium finishers</span><span class="call-answer">Correct: <b>Yes</b></span></span></div></th>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
                 <td class="hit"><span class="mark" title="Correct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12.5 9 18 20 6"/></svg><span class="sr-only">Correct</span></span></td>
@@ -1736,7 +1739,7 @@
             <li>Two defining calls missed: Antonelli and no champion retirement</li>
           </ul>
         </div>
-        <p class="read-body">The group read the season's broad shape well — <strong>D, K, L, R, S, T and U</strong> all landed at six of seven. But the title came down to the calls where the room agreed on the wrong answer. Both winners did it without picking the champion.</p>
+        <p class="read-body">The group read the season's broad shape well — the top-four teams, the podium spread, Sainz over Albon, Ocon out. But the title came down to the calls where the room agreed on the wrong answer. Both winners did it without picking the champion.</p>
       </div>
     </section>
 
